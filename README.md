@@ -1,3 +1,8 @@
+Name : Boafo Festus Ofosu
+Course Title : FOUNDATIONS OF MULTIMEDIA AND WEB DESIGN?
+Course Code : IT 245 
+Lecture Nme : MR EBENEZER AKAGLO
+
 # SafeWeb Ghana - Digital Safety &amp; Smart Internet Use
 
 **Subject Area:** IT245 Foundations of Multimedia and Web Design
