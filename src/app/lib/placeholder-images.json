@@ -1,0 +1,41 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-image",
+      "description": "Digital security illustration",
+      "imageUrl": "https://picsum.photos/seed/safeweb-hero/1200/600",
+      "imageHint": "cyber security"
+    },
+    {
+      "id": "password-security",
+      "description": "Locked padlock and digital keys",
+      "imageUrl": "https://picsum.photos/seed/safeweb-pass/600/400",
+      "imageHint": "password security"
+    },
+    {
+      "id": "phishing-alert",
+      "description": "Phishing email warning",
+      "imageUrl": "https://picsum.photos/seed/safeweb-fish/600/400",
+      "imageHint": "phishing alert"
+    },
+    {
+      "id": "privacy-settings",
+      "description": "Social media privacy dashboard",
+      "imageUrl": "https://picsum.photos/seed/safeweb-privacy/600/400",
+      "imageHint": "privacy settings"
+    },
+    {
+      "id": "gallery-1",
+      "description": "Mobile security check",
+      "imageUrl": "https://picsum.photos/seed/gallery1/800/600",
+      "imageHint": "mobile security"
+    },
+    {
+      "id": "gallery-2",
+      "description": "Safe browsing icons",
+      "imageUrl": "https://picsum.photos/seed/gallery2/800/600",
+      "imageHint": "safe browsing"
+    }
+  ]
+}
